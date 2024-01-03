@@ -7,7 +7,8 @@ The bounds controls the initial size of the graph it is defined through four num
 ```
 bounds: [-10, 10, -10, 10]
 ```
-![20240103_13h51m19s_grim](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/1c77dae1-b34f-4deb-9f3e-b953359c1a1f)
+
+![bounds](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/43f2c694-07aa-4537-879c-c6a5c280e3e0)
 
 ## Keep Aspect Ratio
 
@@ -21,13 +22,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "circle", def: [[0,0], 5]}
-]
-```
+![keepAspectRatio](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/73cefe5a-d9b5-4037-b193-81ee33148ebb)
 
 ## Navigation
 
@@ -54,9 +49,7 @@ With navigation
 bounds: [-10, 10, 10, -10]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-```
+![navigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/5b094d88-287e-4d16-9227-4f08ec3c9f9f)
 
 Without navigation
 
@@ -65,10 +58,7 @@ bounds: [-10, 10, 10, -10]
 showNavigation: false
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-showNavigation: false
-```
+![noNavigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9b0ea6d0-d515-41dc-a40e-1c66593de5f7)
 
 ## Elements
 
@@ -125,12 +115,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "functiongraph", def: ["f:Math.sin(x)"]}
-]
-```
+![creatingFunctions](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9fca2b76-633a-41b6-bba1-d2a2ae5a8264)
 
 #### Composing Elements
 Elements can be composed to make other elements if an elements takes a point or line as a parameter then you can give it an already existing one. The element given as a parameter has to be defined before where it is being used and is accessed by passing in the index number starting at 0 for the element as a string with an e before it `"e0"`.
@@ -146,14 +131,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10,10,10,-10]
-elements: [
-	{type: "point", def: [1,1]},
-	{type: "point", def: [4,5]},
-	{type: "line", def: ["e0","e1"]}
-]
-```
+![composing](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/b2342cef-347c-46ff-ac29-ffa113d296ca)
 
 ### Arrow 
 
@@ -166,12 +144,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "arrow", def: [[2,0], [-1,4]]}
-]
-```
+![arrow](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/db4a3f91-3652-4e7b-9ddb-fe7ab6cbfd73)
 
 ### Boxplot
 
@@ -185,13 +158,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "boxplot", def: [[-1, 2, 3, 3.5, 5], 2, 4]}
-]
-```
+![boxplot](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/41fa764d-c549-4458-ae93-e464d6c4cd98)
 
 ### Chart
 
@@ -213,12 +180,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "bar"}}
-]
-```
+![chartBar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/c609703f-4d21-4d4a-9d34-cd7c01be8bb3)
 
 #### Fit
 
@@ -229,12 +191,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "fit"}}
-]
-```
+![chartFit](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/54e2841c-82c9-45fb-8008-e47cf69909c5)
 
 #### Line
 
@@ -245,12 +202,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "line"}}
-]
-```
+![chartLine](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/b95d48df-753e-427d-82d4-6bedd16a051d)
 
 #### Pie
 
@@ -261,12 +213,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "pie"}}
-]
-```
+![chartPie](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4a66ebb2-0f11-4956-ba9f-5dcef718aa52)
 
 #### Points
 
@@ -295,12 +242,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [[1,2,3],[4,3,2],[-5, -6, 0],[-1,5,1]], att: {chartStyle: "radar", paramArray: ["x", "y", "z"]}}
-]
-```
+![chartRadar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/a5007ddd-616c-4161-8964-383b8284beed)
 
 #### Spline
 
@@ -313,12 +255,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "chart", def: [[1,2,3],[4,3,2]], att: {chartStyle: "spline"}}
-]
-```
+![chartSpline](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/fd450285-8e6e-49ef-90dd-435579a152ce)
 
 ### Circumcircle
 
@@ -332,12 +269,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "circumcircle", def: [[0,2], [2,1], [3,3]]}
-]
-```
+![circumcircle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/02b4d2b7-00ec-40ab-98ad-4be901ab9104)
 
 ### Circle
 
@@ -351,13 +283,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "circle", def: [[0, 0],3]}
-]
-```
+![circle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3b6062d0-92da-41b9-a77f-08c041f8b7eb)
 
 ### Circumcenter
 
@@ -370,12 +296,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "circumcenter", def: [[0,2], [2,1], [3,3]]}
-]
-```
+![circumcenter](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/03bfa18b-1da9-42f8-a667-c9cfe11ad2d3)
 
 ### CircumcircleArc
 
@@ -388,12 +309,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "circumcirclearc", def: [[0,2], [2,1], [3,3]]}
-]
-```
+![circumcircleArc](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4aae0d63-5362-4f7b-bba3-e100b4445b7d)
 
 ### Curve
 
@@ -411,13 +327,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "curve", def: ["f:x-Math.sin(x)", "f:1-Math.cos(x)", 0, "f:2*Math.PI"]}
-]
-```
+![curveParametric](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/956d2075-cee3-4338-8096-41ad8d3bc5ab)
 
 #### Polar
 
@@ -431,13 +341,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "curve", def: ["f:1-Math.cos(x)", [1,0], 0, "f:2*Math.PI"]}
-]
-```
+![curvePolar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3a965adc-f691-4b45-bf1b-99b426386c9e)
 
 #### Data Plots
 
@@ -451,13 +355,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "curve", def: [[0,1,2,3,4,5,6,7,8,9],[9.2,1.3,7.2,-1.2,4.0,5.3,0.2,6.5,1.1,0.0]]}
-]
-```
+![curveData](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/21e8d9ee-2312-4996-b48b-95b1be9d445a)
 
 ### CurveDifference
 
@@ -474,16 +372,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curvedifference", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
-]
-```
+![curveDifference](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/2a597ddf-5bac-4da5-b9af-2cfe5476bc92)
 
 ### CurveIntersection
 
@@ -500,17 +389,7 @@ elements: [
 ]
 ```
 
-
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curveintersection", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
-]
-```
+![curveIntersection](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/51f6c91e-f62b-422a-8183-7b7ac452b432)
 
 ### CurveUnion
 
@@ -527,16 +406,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curveunion", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
-]
-```
+![curveUnion](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/1a6c67a7-e8a0-4b59-ac0f-a7a73d289f60)
 
 ### Ellipse
 
@@ -549,13 +419,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "ellipse", def: [[0, 0],[5,0],6]}
-]
-```
+![ellipse](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/7c411c64-f47f-4299-a90b-a529ea0d2917)
 
 ### Functiongraph
 
@@ -569,12 +433,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "functiongraph", def: ["f:Math.sin(x)"]}
-]
-```
+![functiongraph](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/8a5753cb-360f-4d14-8a19-97be2418f5ae)
 
 ### Glider
 
@@ -589,14 +448,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "circle", def: [[0,2], 2]},
-	{type: "glider", def: ["e0"]}
-]
-```
+![glider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/65737a46-d361-4370-9bed-e33400138a71)
 
 ### Incenter
 
@@ -610,13 +462,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "incenter", def: [[0,2],[2,1], [3,4]]}
-]
-```
+![incenter](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/2f9e3a44-37dd-4f8e-a568-0737b3ad388d)
 
 ### Inequality
 
@@ -630,13 +476,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "line", def: [[1,1],[0,0]]},
-	{type: "inequality", def: ["e0"]}
-]
-```
+![inequality](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/bb021303-70ef-46a3-8126-d03f88714871)
 
 ### Integral
 
@@ -651,13 +491,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "functiongraph", def: ["2*x"]},
-	{type: "integral", def: [[-2,2], "e0"]}
-]
-```
+![integral](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/8387f51b-d9e7-48f1-aeac-90a32f55df5d)
 
 ### Intersection
 
@@ -672,14 +506,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "line", def: [[0, 0],[1,1]]},
-	{type: "line", def: [[-2,0],[1, -4]]},
-	{type: "intersection", def: ["e0", "e1"]}
-]
-```
+![intersection](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/6ae40847-4045-4b41-aa76-fec0273c3565)
 
 ### Line
 
@@ -692,12 +519,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "line", def: [[0,0],[4,1]]}
-]
-```
+![line](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4e3d8e98-a152-42bf-9a42-97b8ea73af92)
 
 ### Parabola
 
@@ -710,12 +532,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "parabola", def: [[2,0], [[-1,4],[-1,-4]]]}
-]
-```
+![parabola](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/e47e815d-b15b-4136-bc08-be5580d64484)
 
 ### Parallel
 
@@ -729,13 +546,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "line", def: [[1,2],[2,4]]},
-	{type: "parallel", def: ["e0",[5,5]]}
-]
-```
+![parallel](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/69f1e2d3-64d1-4397-a73c-9e0e106f383f)
 
 ### Perpendicular
 
@@ -750,13 +561,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "line", def: [[1,2],[2,4]]},
-	{type: "perpendicular", def: ["e0",[5,5]]}
-]
-```
+![perpendicular](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/6d0d31eb-8ae4-4640-b46a-edb2d9fe9836)
 
 ### Point
 
@@ -769,12 +574,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10,10,10,-10]
-elements: [
-	{type: "point", def: [1,1]}
-]
-```
+![point](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/7dc12ecb-b438-4dad-bb36-4389058a5613)
 
 ### Polygon
 
@@ -787,12 +587,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "polygon", def: [[2,0], [-1,4], [3,4]]}
-]
-```
+![polygon](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3229212f-97d2-4995-8988-b675c1bc1039)
 
 ### Polygonalchain
 
@@ -806,13 +601,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "polygonalchain", def: [[0,2],[2,1], [3,4]]}
-]
-```
+![polygonalchain](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4c1d86c2-68ba-4a4f-a580-552309f9fe7e)
 
 ### RegularPolygon
 
@@ -826,13 +615,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "regularpolygon", def: [[0,2],[2,1], 5]}
-]
-```
+![regularPolygon](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4f156743-7a3f-4c56-821c-19612890b77c)
 
 ### Riemannsum
 
@@ -855,12 +638,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "riemannsum", def: ["f:x", 10, "upper"]}
-]
-```
+![riemannsum](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/35d3e1de-0b67-4365-931f-0dad395d4520)
 
 ### Sector
 
@@ -874,13 +652,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "sector", def: [[0,2],[1,4],[4,-4]]}
-]
-```
+![sector](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/ee5cf892-5f46-4adc-bc51-70cb54fad319)
 
 ### Semicircle
 
@@ -893,13 +665,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "semicircle", def: [[0, 0],[6,0]]}
-]
-```
+![semicircle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/f7c5116d-54e5-433d-889d-844a7b2c17b2)
 
 ### Slider
 
@@ -912,12 +678,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "slider", def: [[1,2],[3,2],[1,5,10]]}
-]
-```
+![slider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/33b89c72-c47d-4f8c-ba5d-687ee20c26e1)
 
 ### Stepfunction
 
@@ -931,13 +692,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "stepfunction", def: [[0,1,2,3,4,5], [1,3,0,2,2,1]]}
-]
-```
+![stepfunction](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/ca9cc81d-ef29-461a-87f4-7a95639f1ca1)
 
 ### Tangent
 
@@ -953,15 +708,7 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: "circle", def: [[0,2], 2]},
-	{type: "glider", def: ["e0"]},
-	{type: "tangent", def: ["e1"]}
-]
-```
+![tangent](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/0bc094be-b8b4-49d7-920c-94eb98922c81)
 
 ### Tape Measure
 
@@ -976,11 +723,5 @@ elements: [
 ]
 ```
 
-```graph
-bounds: [-10, 10, 10, -10]
-elements: [
-	{type: "tapemeasure", def: [[0,2], [2,1]]},
-	{type: "point", def: [2,2]},
-	{type: "point", def: [4,1]}
-]
-```
+![tapemeasure](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/d7f93974-9d7f-46af-a0cf-997a585806f7)
+
