@@ -7,10 +7,7 @@ The bounds controls the initial size of the graph it is defined through four num
 ```
 bounds: [-10, 10, -10, 10]
 ```
-
-```graph
-bounds: [-10, 10, 10, -10]
-```
+![20240103_13h51m19s_grim](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/1c77dae1-b34f-4deb-9f3e-b953359c1a1f)
 
 ## Keep Aspect Ratio
 
