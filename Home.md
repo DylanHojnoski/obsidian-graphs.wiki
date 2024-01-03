@@ -4,7 +4,7 @@ Obsidian Graphs is controlled through using a code block with the "graph" langua
 
 The bounds controls the initial size of the graph it is defined through four numbers in an array `[xmin, ymax, xmax, ymin]`
 
-```
+```graph
 bounds: [-10, 10, -10, 10]
 ```
 
