@@ -507,6 +507,22 @@ elements: [
 
 ![glider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/65737a46-d361-4370-9bed-e33400138a71)
 
+### ImplicitCurve
+
+Creates an implicit curve from an implicit equation with two independent variables (x,y). It takes a function as a parameter with x and y as the variables.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+keepAspectRatio: true
+elements: [
+	{type: "implicitcurve", def: ["f:1/16*x**2+y**2-1"]},
+]
+```
+````
+
+![implcitcurve](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/163dde92-3446-4377-b486-26f95e6be6d8)
+
 ### Incenter
 
 Creates the incenter of a triangle from the three points taken as parameters `[[x,y],[x,y],[x,y]]`
