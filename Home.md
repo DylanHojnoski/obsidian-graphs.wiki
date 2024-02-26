@@ -4,9 +4,11 @@ Obsidian Graphs is controlled through using a code block with the "graph" langua
 
 The bounds controls the initial size of the graph it is defined through four numbers in an array `[xmin, ymax, xmax, ymin]`
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 ```
+````
 
 ![bounds](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/43f2c694-07aa-4537-879c-c6a5c280e3e0)
 
@@ -14,13 +16,15 @@ bounds: [-10, 10, -10, 10]
 
 `keepAspectRatio` when set to true makes it so that the scale of both axis will always be the same. This is good when graphing a circle and wanting it to actually appear like a circle.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "circle", def: [[0,0], 5]}
 ]
 ```
+````
 
 ![keepAspectRatio](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/73cefe5a-d9b5-4037-b193-81ee33148ebb)
 
@@ -45,18 +49,22 @@ At the bottom right of the graph there is navigation to move within the graph. B
 	
 With navigation
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 ```
+````
 
 ![navigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/5b094d88-287e-4d16-9227-4f08ec3c9f9f)
 
 Without navigation
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 showNavigation: false
 ```
+````
 
 ![noNavigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9b0ea6d0-d515-41dc-a40e-1c66593de5f7)
 
@@ -108,12 +116,14 @@ Some examples:
 * `Math.cos()`
 * `Math.pow()`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "functiongraph", def: ["f:Math.sin(x)"]}
 ]
 ```
+````
 
 ![creatingFunctions](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9fca2b76-633a-41b6-bba1-d2a2ae5a8264)
 
@@ -122,7 +132,8 @@ Elements can be composed to make other elements if an elements takes a point or 
 
 For example a line requires two points to be created so we can create two points before the line and then pass in the points as parameters.
 
-```
+````
+```graph
 bounds: [-10,10,10,-10]
 elements: [
 	{type: "point", def: [1,1]},
@@ -130,6 +141,7 @@ elements: [
 	{type: "line", def: ["e0","e1"]}
 ]
 ```
+````
 
 ![composing](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/b2342cef-347c-46ff-ac29-ffa113d296ca)
 
@@ -137,12 +149,14 @@ elements: [
 
 Arrow creates an arrow on the graph it takes two points with the second point being where the arrow head is pointing
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "arrow", def: [[2,0], [-1,4]]}
 ]
 ```
+````
 
 ![arrow](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/db4a3f91-3652-4e7b-9ddb-fe7ab6cbfd73)
 
@@ -150,13 +164,15 @@ elements: [
 
 Creates a boxplot which takes an array containing at least 5 quantiles and then a number for the axis position and a number for the width `[[quantiles], axis, width]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "boxplot", def: [[-1, 2, 3, 3.5, 5], 2, 4]}
 ]
 ```
+````
 
 ![boxplot](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/41fa764d-c549-4458-ae93-e464d6c4cd98)
 
@@ -173,74 +189,88 @@ Chart creates different types of charts it takes in an array of data and in the 
 
 #### Bar
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "bar"}}
 ]
 ```
+````
 
 ![chartBar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/c609703f-4d21-4d4a-9d34-cd7c01be8bb3)
 
 #### Fit
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "fit"}}
 ]
 ```
+````
 
 ![chartFit](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/54e2841c-82c9-45fb-8008-e47cf69909c5)
 
 #### Line
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "line"}}
 ]
 ```
+````
 
 ![chartLine](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/b95d48df-753e-427d-82d4-6bedd16a051d)
 
 #### Pie
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "pie"}}
 ]
 ```
+````
 
 ![chartPie](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4a66ebb2-0f11-4956-ba9f-5dcef718aa52)
 
 #### Points
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "points"}}
 ]
 ```
+````
 
+````
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "chart", def: [1,2,3,4], att: {chartStyle: "points"}}
 ]
 ```
+````
 
 #### Radar
 
 Radar needs a paramArray
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [[1,2,3],[4,3,2],[-5, -6, 0],[-1,5,1]], att: {chartStyle: "radar", paramArray: ["x", "y", "z"]}}
 ]
 ```
+````
 
 ![chartRadar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/a5007ddd-616c-4161-8964-383b8284beed)
 
@@ -248,12 +278,14 @@ elements: [
 
 Takes an array of x coordinates and an array of y coordinates
 
-```
+````
+```graph
 bounds: [-10, 10, -10, 10]
 elements: [
 	{type: "chart", def: [[1,2,3],[4,3,2]], att: {chartStyle: "spline"}}
 ]
 ```
+````
 
 ![chartSpline](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/fd450285-8e6e-49ef-90dd-435579a152ce)
 
@@ -262,12 +294,14 @@ elements: [
 
 Creates a circle that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "circumcircle", def: [[0,2], [2,1], [3,3]]}
 ]
 ```
+````
 
 ![circumcircle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/02b4d2b7-00ec-40ab-98ad-4be901ab9104)
 
@@ -275,13 +309,15 @@ elements: [
 
 Circle creates a circle at the given x,y point and then takes a radius
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 "keepAspectRation": true
 elements: [
 	{type: "circle", def: [[0, 0],3]}
 ]
 ```
+````
 
 ![circle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3b6062d0-92da-41b9-a77f-08c041f8b7eb)
 
@@ -289,12 +325,14 @@ elements: [
 
 Creates a point at the midpoint of three points. Takes three points for the parameters `[[x,y],[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "circumcenter", def: [[0,2], [2,1], [3,3]]}
 ]
 ```
+````
 
 ![circumcenter](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/03bfa18b-1da9-42f8-a667-c9cfe11ad2d3)
 
@@ -302,12 +340,14 @@ elements: [
 
 Creates an arc that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "circumcirclearc", def: [[0,2], [2,1], [3,3]]}
 ]
 ```
+````
 
 ![circumcircleArc](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4aae0d63-5362-4f7b-bba3-e100b4445b7d)
 
@@ -319,13 +359,15 @@ Creates a curve which can make parametric curve, polar curves, or data plots.
 
 The first parameter is a number or function that describes the x-coordinate. The second parameter is a number of function that describes the y-corrdinate. The third and fourth parameter are optional and define the left and right interval borders for the curve
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "curve", def: ["f:x-Math.sin(x)", "f:1-Math.cos(x)", 0, "f:2*Math.PI"]}
 ]
 ```
+````
 
 ![curveParametric](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/956d2075-cee3-4338-8096-41ad8d3bc5ab)
 
@@ -333,13 +375,15 @@ elements: [
 
 The first parameter is a function in terms of phi (use x as variable). The second parameter is the offset of the curve and has to be an array containing numbers. The third and fourth parameters describe the left and right interval border
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "curve", def: ["f:1-Math.cos(x)", [1,0], 0, "f:2*Math.PI"]}
 ]
 ```
+````
 
 ![curvePolar](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3a965adc-f691-4b45-bf1b-99b426386c9e)
 
@@ -347,13 +391,15 @@ elements: [
 
 The first parameter is an array of the x values and the second parameter is an array of the y values.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "curve", def: [[0,1,2,3,4,5,6,7,8,9],[9.2,1.3,7.2,-1.2,4.0,5.3,0.2,6.5,1.1,0.0]]}
 ]
 ```
+````
 
 ![curveData](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/21e8d9ee-2312-4996-b48b-95b1be9d445a)
 
@@ -361,7 +407,8 @@ elements: [
 
 Difference of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
@@ -371,6 +418,7 @@ elements: [
 	{type: "curvedifference", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
+````
 
 ![curveDifference](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/2a597ddf-5bac-4da5-b9af-2cfe5476bc92)
 
@@ -378,7 +426,8 @@ elements: [
 
 Intersection of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
@@ -388,6 +437,7 @@ elements: [
 	{type: "curveintersection", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
+````
 
 ![curveIntersection](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/51f6c91e-f62b-422a-8183-7b7ac452b432)
 
@@ -395,7 +445,8 @@ elements: [
 
 Union of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
@@ -405,6 +456,7 @@ elements: [
 	{type: "curveunion", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
+````
 
 ![curveUnion](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/1a6c67a7-e8a0-4b59-ac0f-a7a73d289f60)
 
@@ -412,12 +464,14 @@ elements: [
 
 Ellipse creates an ellipse which takes two x,y points and a number for the length of the major axis
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "ellipse", def: [[0, 0],[5,0],20]}
 ]
 ```
+````
 
 ![ellipse](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/7c411c64-f47f-4299-a90b-a529ea0d2917)
 
@@ -425,13 +479,14 @@ elements: [
 
 Function creates an element based on a function and can use both x and y in the function.
 
-
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "functiongraph", def: ["f:Math.sin(x)"]}
 ]
 ```
+````
 
 ![functiongraph](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/8a5753cb-360f-4d14-8a19-97be2418f5ae)
 
@@ -439,7 +494,8 @@ elements: [
 
 Creates a glider which lives on another element. Takes a element as a parameter `["e0"]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
@@ -447,6 +503,7 @@ elements: [
 	{type: "glider", def: ["e0"]}
 ]
 ```
+````
 
 ![glider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/65737a46-d361-4370-9bed-e33400138a71)
 
@@ -454,13 +511,15 @@ elements: [
 
 Creates the incenter of a triangle from the three points taken as parameters `[[x,y],[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "incenter", def: [[0,2],[2,1], [3,4]]}
 ]
 ```
+````
 
 ![incenter](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/2f9e3a44-37dd-4f8e-a568-0737b3ad388d)
 
@@ -468,13 +527,15 @@ elements: [
 
 Inequalities can be displayed by creating an element and in the and passing in another element as a parameter. The default is less than or equal to. To make it greater than or equal to in `att` set `"inverse": true` .
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "line", def: [[1,1],[0,0]]},
 	{type: "inequality", def: ["e0"]}
 ]
 ```
+````
 
 ![inequality](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/bb021303-70ef-46a3-8126-d03f88714871)
 
@@ -482,14 +543,15 @@ elements: [
 
 Creates an integral of an existing function on the graph. Takes in an array for the min and max range of the integral and then the element that contains the function graph `[[-2.0, 2.0], "e0"`
 
-
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "functiongraph", def: ["2*x"]},
 	{type: "integral", def: [[-2,2], "e0"]}
 ]
 ```
+````
 
 ![integral](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/8387f51b-d9e7-48f1-aeac-90a32f55df5d)
 
@@ -497,7 +559,8 @@ elements: [
 
 Intersection displays a point where to graph elements intersect. It takes the index within the elements array starting at 0  with the letter "e" before it  like `"e0"` for which graph elements to use. 
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "line", def: [[0, 0],[1,1]]},
@@ -505,6 +568,7 @@ elements: [
 	{type: "intersection", def: ["e0", "e1"]}
 ]
 ```
+````
 
 ![intersection](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/6ae40847-4045-4b41-aa76-fec0273c3565)
 
@@ -512,12 +576,14 @@ elements: [
 
 Lines are created by defining a line with two points
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "line", def: [[0,0],[4,1]]}
 ]
 ```
+````
 
 ![line](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4e3d8e98-a152-42bf-9a42-97b8ea73af92)
 
@@ -525,12 +591,14 @@ elements: [
 
 Parabola creates a parabola on the graph and takes a point for the focus and a line for the directrix
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "parabola", def: [[2,0], [[-1,4],[-1,-4]]]}
 ]
 ```
+````
 
 ![parabola](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/e47e815d-b15b-4136-bc08-be5580d64484)
 
@@ -538,13 +606,15 @@ elements: [
 
 Creates a line parallel to a line and goes through a point. Takes in a line for the first parameter and a point for the second.
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "line", def: [[1,2],[2,4]]},
 	{type: "parallel", def: ["e0",[5,5]]}
 ]
 ```
+````
 
 ![parallel](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/69f1e2d3-64d1-4397-a73c-9e0e106f383f)
 
@@ -552,14 +622,15 @@ elements: [
 
 Creates a line that is perpendicular to a line and goes through a point. Takes in a line for the first parameter which can be defined there or an existing element and then a point which can be defined or an existing element. 
 
-
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "line", def: [[1,2],[2,4]]},
 	{type: "perpendicular", def: ["e0",[5,5]]}
 ]
 ```
+````
 
 ![perpendicular](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/6d0d31eb-8ae4-4640-b46a-edb2d9fe9836)
 
@@ -567,12 +638,14 @@ elements: [
 
 Points are put onto the graph with an x and y definition
 
-```
+````
+```graph
 bounds: [-10,10,10,-10]
 elements: [
 	{type: "point", def: [1,1]}
 ]
 ```
+````
 
 ![point](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/7dc12ecb-b438-4dad-bb36-4389058a5613)
 
@@ -580,12 +653,14 @@ elements: [
 
 Polygon creates a polygon on the graph it takes in as many points as you give it
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "polygon", def: [[2,0], [-1,4], [3,4]]}
 ]
 ```
+````
 
 ![polygon](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3229212f-97d2-4995-8988-b675c1bc1039)
 
@@ -593,13 +668,15 @@ elements: [
 
 Creates connected series of lines from an array of points `[[x,y],[x,y],...`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "polygonalchain", def: [[0,2],[2,1], [3,4]]}
 ]
 ```
+````
 
 ![polygonalchain](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4c1d86c2-68ba-4a4f-a580-552309f9fe7e)
 
@@ -607,13 +684,15 @@ elements: [
 
 Creates a regular polygon which takes two points the defines the baseline and a number defines the number of vertices `[[x,y],[x,y], vertices]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "regularpolygon", def: [[0,2],[2,1], 5]}
 ]
 ```
+````
 
 ![regularPolygon](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/4f156743-7a3f-4c56-821c-19612890b77c)
 
@@ -631,12 +710,14 @@ Types
 * simpson
 * trapezoidal
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "riemannsum", def: ["f:x", 10, "upper"]}
 ]
 ```
+````
 
 ![riemannsum](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/35d3e1de-0b67-4365-931f-0dad395d4520)
 
@@ -644,13 +725,15 @@ elements: [
 
 Creates a sector based on three points. Takes three points as parameter `[[x,y],[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "sector", def: [[0,2],[1,4],[4,-4]]}
 ]
 ```
+````
 
 ![sector](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/ee5cf892-5f46-4adc-bc51-70cb54fad319)
 
@@ -658,12 +741,14 @@ elements: [
 
 Semicircle creates a semicircle which takes two points and makes and ark between them
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "semicircle", def: [[0, 0],[6,0]]}
 ]
 ```
+````
 
 ![semicircle](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/f7c5116d-54e5-433d-889d-844a7b2c17b2)
 
@@ -671,12 +756,14 @@ elements: [
 
 Creates a slider that you can use to change values of elements. in put takes two points for where to put the slider  and then an array that holds the range of the slider and the starting point `[[x,y],[x,y],[min,start,max]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "slider", def: [[1,2],[3,2],[1,5,10]]}
 ]
 ```
+````
 
 ![slider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/33b89c72-c47d-4f8c-ba5d-687ee20c26e1)
 
@@ -684,13 +771,15 @@ elements: [
 
 Creates a step function which takes two arrays the first one for x values and the second for y values `[[x values], [y values]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
 	{type: "stepfunction", def: [[0,1,2,3,4,5], [1,3,0,2,2,1]]}
 ]
 ```
+````
 
 ![stepfunction](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/ca9cc81d-ef29-461a-87f4-7a95639f1ca1)
 
@@ -698,7 +787,8 @@ elements: [
 
 Creates a tangent line based on where a glider is on an element. Takes a glider as a parameter `["e0"]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
@@ -707,6 +797,7 @@ elements: [
 	{type: "tangent", def: ["e1"]}
 ]
 ```
+````
 
 ![tangent](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/0bc094be-b8b4-49d7-920c-94eb98922c81)
 
@@ -714,7 +805,8 @@ elements: [
 
 Creates a tape measure that can be used to measure the distance between points. Takes tow points as parameters `[[x,y],[x,y]]`
 
-```
+````
+```graph
 bounds: [-10, 10, 10, -10]
 elements: [
 	{type: "tapemeasure", def: [[0,2], [2,1]]},
@@ -722,6 +814,7 @@ elements: [
 	{type: "point", def: [4,1]}
 ]
 ```
+````
 
 ![tapemeasure](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/d7f93974-9d7f-46af-a0cf-997a585806f7)
 
