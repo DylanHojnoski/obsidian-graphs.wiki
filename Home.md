@@ -818,3 +818,17 @@ elements: [
 
 ![tapemeasure](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/d7f93974-9d7f-46af-a0cf-997a585806f7)
 
+### Text
+Create a text object. Takes an x and y position as parameters and a string [x,y, "string"]. You can anchor a text object to another element by putting anchor: "e0" in the att.
+
+````
+```graph
+bounds: [-10,10,10,-10]
+elements: [
+	{type: "point", def: [0,1]},
+	{type: "text", def: [1,1, "Hello"], att: {anchor: "e0"}}
+]
+```
+````
+
+![text](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3c0ce809-886a-4351-a4ed-ae32438cc9aa)
