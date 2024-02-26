@@ -24,7 +24,7 @@
 
 [Ellipse](#Ellipse)
 
-[Functiongraph](#Functiongraph))
+[Functiongraph](#Functiongraph)
 
 [Glider](#Glider)
 
