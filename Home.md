@@ -148,7 +148,7 @@ elements: [
 
 ### Arrow 
 
-Arrow creates an arrow on the graph it takes two points with the second point being where the arrow head is pointing
+Arrow creates an arrow on the graph it takes two points with the second point being where the arrow head is pointing `[[x,y], [x,y]]`.
 
 ````
 ```graph
@@ -163,7 +163,7 @@ elements: [
 
 ### Boxplot
 
-Creates a boxplot which takes an array containing at least 5 quantiles and then a number for the axis position and a number for the width `[[quantiles], axis, width]`
+Creates a boxplot which takes an array containing at least 5 quantiles and then a number for the axis position and a number for the width `[[quantiles], axis, width]`.
 
 ````
 ```graph
@@ -179,7 +179,7 @@ elements: [
 
 ### Chart
 
-Chart creates different types of charts it takes in an array of data and in the att you need to set chartStyle which can be
+Chart creates different types of charts it takes in an array of data and in the att you need to set chartStyle which can be:
 * bar
 * fit
 * line
@@ -262,7 +262,7 @@ elements: [
 
 #### Radar
 
-Radar needs a paramArray
+Radar needs a paramArray.
 
 ````
 ```graph
@@ -293,7 +293,7 @@ elements: [
 ### Circumcircle
 
 
-Creates a circle that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`
+Creates a circle that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`.
 
 ````
 ```graph
@@ -308,7 +308,7 @@ elements: [
 
 ### Circle
 
-Circle creates a circle at the given x,y point and then takes a radius
+Circle creates a circle at the given x,y point and then takes a radius `[[x,y], radius]`.
 
 ````
 ```graph
@@ -339,7 +339,7 @@ elements: [
 
 ### CircumcircleArc
 
-Creates an arc that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`
+Creates an arc that lies on three points. Takes three points as the parameters `[[x,y],[x,y],[x,y]]`.
 
 ````
 ```graph
@@ -358,7 +358,7 @@ Creates a curve which can make parametric curve, polar curves, or data plots.
 
 #### Parametric
 
-The first parameter is a number or function that describes the x-coordinate. The second parameter is a number of function that describes the y-corrdinate. The third and fourth parameter are optional and define the left and right interval borders for the curve
+The first parameter is a number or function that describes the x-coordinate. The second parameter is a number of function that describes the y-coordinate. The third and fourth parameter are optional and define the left and right interval borders for the curve.
 
 ````
 ```graph
@@ -374,7 +374,7 @@ elements: [
 
 #### Polar
 
-The first parameter is a function in terms of phi (use x as variable). The second parameter is the offset of the curve and has to be an array containing numbers. The third and fourth parameters describe the left and right interval border
+The first parameter is a function in terms of phi (use x as variable). The second parameter is the offset of the curve and has to be an array containing numbers. The third and fourth parameters describe the left and right interval border.
 
 ````
 ```graph
@@ -406,7 +406,7 @@ elements: [
 
 ### CurveDifference
 
-Difference of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
+Difference of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att` which takes a string of a hex code or color name.
 
 ````
 ```graph
@@ -425,7 +425,7 @@ elements: [
 
 ### CurveIntersection
 
-Intersection of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
+Intersection of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att` which takes a string of a hex code or color name.
 
 ````
 ```graph
@@ -444,7 +444,7 @@ elements: [
 
 ### CurveUnion
 
-Union of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att`.
+Union of two closed path elements. Takes two elements for parameters. You will also want to put a `fillColor` in the `att` which takes a string of a hex code or color name.
 
 ````
 ```graph
@@ -463,13 +463,13 @@ elements: [
 
 ### Ellipse
 
-Ellipse creates an ellipse which takes two x,y points and a number for the length of the major axis
+Ellipse creates an ellipse which takes two x,y points and a number for the length of the major axis `[[x,y], [x,y], length]`.
 
 ````
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "ellipse", def: [[0, 0],[5,0],20]}
+	{type: "ellipse", def: [[0,0], [5,0], 20]}
 ]
 ```
 ````
@@ -478,7 +478,7 @@ elements: [
 
 ### Functiongraph
 
-Function creates an element based on a function and can use both x and y in the function.
+Function creates an element based on a function that has the x as it parameter. The second parameter is a number that gives the start of the bounds and the third parameter is a number that gives the end of the bounds. `["f:", start, end]`
 
 ````
 ```graph
@@ -493,7 +493,7 @@ elements: [
 
 ### Glider
 
-Creates a glider which lives on another element. Takes a element as a parameter `["e0"]`
+Creates a glider which lives on another element and moves along its path. Takes a element as a parameter `["e0"]`
 
 ````
 ```graph
@@ -510,7 +510,7 @@ elements: [
 
 ### ImplicitCurve
 
-Creates an implicit curve from an implicit equation with two independent variables (x,y). It takes a function as a parameter with x and y as the variables.
+Creates an implicit curve from an implicit equation with two independent variables (x,y). It takes a function as a parameter with x and y as the variables. `["f:"]`.
 
 ````
 ```graph
@@ -526,7 +526,7 @@ elements: [
 
 ### Incenter
 
-Creates the incenter of a triangle from the three points taken as parameters `[[x,y],[x,y],[x,y]]`
+Creates the incenter of a triangle from the three points taken as parameters `[[x,y],[x,y],[x,y]]`.
 
 ````
 ```graph
@@ -542,7 +542,7 @@ elements: [
 
 ### Inequality
 
-Inequalities can be displayed by creating an element and in the and passing in another element as a parameter. The default is less than or equal to. To make it greater than or equal to in `att` set `"inverse": true` .
+Inequalities can be displayed by creating an element and passing it into the inequality element as a parameter. The default is less than or equal to. To make it greater than or equal to in `att` set `"inverse": true`.
 
 ````
 ```graph
@@ -558,13 +558,13 @@ elements: [
 
 ### Integral
 
-Creates an integral of an existing function on the graph. Takes in an array for the min and max range of the integral and then the element that contains the function graph `[[-2.0, 2.0], "e0"`
+Creates an integral of an existing function on the graph. Takes in an array for the min and max range of the integral and then the element that contains the function graph `[[-2.0, 2.0], "e0"]`.
 
 ````
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "functiongraph", def: ["2*x"]},
+	{type: "functiongraph", def: ["f:2*x"]},
 	{type: "integral", def: [[-2,2], "e0"]}
 ]
 ```
@@ -574,7 +574,7 @@ elements: [
 
 ### Intersection
 
-Intersection displays a point where to graph elements intersect. It takes the index within the elements array starting at 0  with the letter "e" before it  like `"e0"` for which graph elements to use. 
+Intersection displays a point where to graph elements intersect. It takes in two elements as parameters to use `["e", "e"]`. 
 
 ````
 ```graph
@@ -591,7 +591,7 @@ elements: [
 
 ### Line
 
-Lines are created by defining a line with two points
+Lines are created by defining a line with two points. It takes two points as parameters `[[x,y], [x,y]]`.
 
 ````
 ```graph
@@ -606,7 +606,7 @@ elements: [
 
 ### Parabola
 
-Parabola creates a parabola on the graph and takes a point for the focus and a line for the directrix
+Parabola creates a parabola on the graph and takes a point for the focus and a line for the directrix `[[x,y], [[x,y],[x,y]]]`.
 
 ````
 ```graph
@@ -621,7 +621,7 @@ elements: [
 
 ### Parallel
 
-Creates a line parallel to a line and goes through a point. Takes in a line for the first parameter and a point for the second.
+Creates a line parallel to a line and goes through a point. Takes in a line for the first parameter and a point for the second `["e", [x,y]]`.
 
 ````
 ```graph
@@ -637,7 +637,7 @@ elements: [
 
 ### Perpendicular
 
-Creates a line that is perpendicular to a line and goes through a point. Takes in a line for the first parameter which can be defined there or an existing element and then a point which can be defined or an existing element. 
+Creates a line that is perpendicular to a line and goes through a point. Takes in a line for the first parameter which can be defined there or an existing element and then a point which can be defined or an existing element `["e", [x,y]]`. 
 
 ````
 ```graph
@@ -653,7 +653,7 @@ elements: [
 
 ### Point
 
-Points are put onto the graph with an x and y definition
+Points are put onto the graph with an x and y definition `[x,y]`.
 
 ````
 ```graph
@@ -668,7 +668,7 @@ elements: [
 
 ### Polygon
 
-Polygon creates a polygon on the graph it takes in as many points as you give it
+Polygon creates a polygon on the graph it takes in as many points as you give it `[[x,y], [x,y], ...]`.
 
 ````
 ```graph
@@ -683,7 +683,7 @@ elements: [
 
 ### Polygonalchain
 
-Creates connected series of lines from an array of points `[[x,y],[x,y],...`
+Creates connected series of lines from an array of points `[[x,y],[x,y],...]`
 
 ````
 ```graph
@@ -699,7 +699,7 @@ elements: [
 
 ### RegularPolygon
 
-Creates a regular polygon which takes two points the defines the baseline and a number defines the number of vertices `[[x,y],[x,y], vertices]`
+Creates a regular polygon which takes two points the defines the baseline and a number defines the number of vertices `[[x,y],[x,y], vertices]`.
 
 ````
 ```graph
@@ -715,7 +715,7 @@ elements: [
 
 ### Riemannsum
 
-Creates a riemannsum for a function that is given. The first parameter is a function, the second one is how many boxes to draw, the third one is the type or riemannsum `["function", #ofBoxes, type]`
+Creates a riemannsum for a function that is given. The first parameter is a function, the second one is how many boxes to draw, the third one is a string of the type of riemannsum `["f:", #ofBoxes, "type"]`.
 
 Types
 * left
@@ -740,7 +740,7 @@ elements: [
 
 ### Sector
 
-Creates a sector based on three points. Takes three points as parameter `[[x,y],[x,y],[x,y]]`
+Creates a sector based on three points. Takes three points as parameter `[[x,y],[x,y],[x,y]]`.
 
 ````
 ```graph
@@ -756,7 +756,7 @@ elements: [
 
 ### Semicircle
 
-Semicircle creates a semicircle which takes two points and makes and ark between them
+Semicircle creates a semicircle which takes two points and makes and ark between them `[[x,y], [x,y]]`.
 
 ````
 ```graph
@@ -771,7 +771,7 @@ elements: [
 
 ### Slider
 
-Creates a slider that you can use to change values of elements. in put takes two points for where to put the slider  and then an array that holds the range of the slider and the starting point `[[x,y],[x,y],[min,start,max]]`
+Creates a slider that you can use to change values of elements. It takes two points for where to put the slider and then an array that holds the range of the slider and the starting point `[[x,y],[x,y],[min,start,max]]`
 
 ````
 ```graph
@@ -786,7 +786,7 @@ elements: [
 
 ### Stepfunction
 
-Creates a step function which takes two arrays the first one for x values and the second for y values `[[x values], [y values]]`
+Creates a step function which takes two arrays the first one for x values and the second for y values `[[x values], [y values]]`.
 
 ````
 ```graph
@@ -802,7 +802,7 @@ elements: [
 
 ### Tangent
 
-Creates a tangent line based on where a glider is on an element. Takes a glider as a parameter `["e0"]`
+Creates a tangent line based on where a glider is on an element. Takes a glider as a parameter `["e"]`.
 
 ````
 ```graph
@@ -820,7 +820,7 @@ elements: [
 
 ### Tape Measure
 
-Creates a tape measure that can be used to measure the distance between points. Takes tow points as parameters `[[x,y],[x,y]]`
+Creates a tape measure that can be used to measure the distance between points. Takes two points which are the starting position as parameters `[[x,y],[x,y]]`.
 
 ````
 ```graph
@@ -836,7 +836,7 @@ elements: [
 ![tapemeasure](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/d7f93974-9d7f-46af-a0cf-997a585806f7)
 
 ### Text
-Create a text object. Takes an x and y position as parameters and a string [x,y, "string"]. You can anchor a text object to another element by putting anchor: "e0" in the att.
+Create a text object. Takes an x and y position as parameters and a string [x,y, "string"]. You can anchor a text object to another element by putting `anchor: "e"` in the `att`.
 
 ````
 ```graph
