@@ -68,6 +68,20 @@ showNavigation: false
 
 ![noNavigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9b0ea6d0-d515-41dc-a40e-1c66593de5f7)
 
+## Axis
+
+You can disable showing the axis and the grid line by setting `axis: false`,
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+axis: false
+elements: [
+	{type: "line", def: [[0,0], [2,3]]}
+]
+```
+````
+
 ## Elements
 
 ### Creating Elements
