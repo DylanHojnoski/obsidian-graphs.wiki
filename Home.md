@@ -74,7 +74,7 @@ showNavigation: false
 
 To create elements you need to make an elements array `elements: []`. Within that array you can make any of the following type of elements.
 
-There are three fields that need to be filled out 
+There are three fields to fill out
 
 1. Type
 	* `"type: "name"`
@@ -84,6 +84,7 @@ There are three fields that need to be filled out
 	*  an array that contains the defining parameters of the element this can be a number, another element, an array of numbers, or a function
 1. Attribute
 	* `att: {}`
+        * this is an optional field
 	* an object that contains attributes which modify features of elements
 		* name
 		* inverse
