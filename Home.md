@@ -813,6 +813,37 @@ elements: [
 
 ![slopeField](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/c7b85a14-89da-41a7-9c5a-724fd5cdf3f1)
 
+### Slopetriangle
+
+Creates slope triangle which displays the slope based on a point on a line. The parameter are a line and a glider which can be passed in through composing elements `["eLine", "eGlider"]`. You can also pass in a tangent as a parameter `["eTangent"]`.
+
+````
+```graph
+bounds: [-10,10,10,-10]
+elements: [
+	{type: "line", def: [[0,0],[2,5]]},
+	{type: "glider", def: [0,0, "e0"]},
+	{type: "slopetriangle", def: ["e0", "e1"]}
+]
+```
+````
+
+![slopeTriangle1](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/01cf7ef8-1f16-4120-a6db-a45ae8fd5e57)
+
+````
+```graph
+bounds: [-10,10,10,-10]
+elements: [
+	{type: "functiongraph", def: ["f:sin(x)"]},
+	{type: "glider", def: [0,0, "e0"]},
+	{type: "tangent", def: ["e1"]},
+	{type: "slopetriangle", def: ["e2"]}
+]
+```
+````
+
+![slopeTriangle2](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/5cbf9421-27a4-4d75-aeda-1ed3e91b23c0)
+
 ### Stepfunction
 
 Creates a step function which takes two arrays the first one for x values and the second for y values `[[x values], [y values]]`.
