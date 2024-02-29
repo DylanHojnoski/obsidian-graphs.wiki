@@ -863,3 +863,18 @@ elements: [
 ````
 
 ![text](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/3c0ce809-886a-4351-a4ed-ae32438cc9aa)
+
+### Vectorfield
+
+Create a vector field that takes in an array of two functions and then an xData and yData array. These arrays contain three values start, steps, and end `[["f:","f:"], [xStart, xSteps, xEnd], [yStart, ySteps, yEnd]]`
+
+````
+```graph
+bounds: [-10,10,10,-10]
+elements: [
+	{type: "vectorfield", def: [["f:sin(y)", "f:cos(x)"], [-6, 25, 6], [-5,20,5]]}
+]
+```
+````
+
+![vectorField](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/deeccf45-6cf2-429a-abe4-c343c0f00de5)
