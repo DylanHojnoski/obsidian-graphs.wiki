@@ -798,6 +798,21 @@ elements: [
 
 ![slider](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/33b89c72-c47d-4f8c-ba5d-687ee20c26e1)
 
+### Slopefield
+
+Creates a slope field which takes in a function and a xData and yData array. The arrays contain the start, steps, and end values `["f:", [xStart, xSteps, xEnd], [yStart, ySteps, yEnd]]`.
+
+````
+```graph
+bounds: [-10,10,10,-10]
+elements: [
+	{type: "slopefield", def: ["f:x*x-x-2", [-6,25,6], [-5,20,5]]}
+]
+```
+````
+
+![slopeField](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/c7b85a14-89da-41a7-9c5a-724fd5cdf3f1)
+
 ### Stepfunction
 
 Creates a step function which takes two arrays the first one for x values and the second for y values `[[x values], [y values]]`.
