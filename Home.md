@@ -121,21 +121,21 @@ Math Operators
 * \
 	* division
 
-For more complex math functions use the [Javascript math functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+For more complex math functions use the [Javascript math functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math). __You do not need to put `Math.` before using a Math function__
 
 Some examples:
-* `Math.PI`
-* `Math.abs()`
-* `Math.exp()`
-* `Math.sin()`
-* `Math.cos()`
-* `Math.pow()`
+* `PI`
+* `abs()`
+* `exp()`
+* `sin()`
+* `cos()`
+* `pow()`
 
 ````
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "functiongraph", def: ["f:Math.sin(x)"]}
+	{type: "functiongraph", def: ["f:sin(x)"]}
 ]
 ```
 ````
