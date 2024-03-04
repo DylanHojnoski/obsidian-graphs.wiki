@@ -96,7 +96,7 @@ There are three fields to fill out
 2.  Definition 
 	* `def: []`
 	*  an array that contains the defining parameters of the element this can be a number, another element, an array of numbers, or a function
-1. Attribute
+1. [Attribute](#Attributes)
 	* `att: {}`
         * this is an optional field
 	* an object that contains attributes which modify features of elements
