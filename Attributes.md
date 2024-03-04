@@ -32,7 +32,7 @@ Changes the color of the fill. Takes a string which can be a hex code or color n
 
 ## label
 
-Creates a label that is attached to the element and 
+Creates a label that is attached to the element.
 
 ## name
 
@@ -41,3 +41,7 @@ Gives a name to the element and the name is displayed by the label. Takes a stri
 ## strokeColor
 
 Changes the colors of strokes which are line on the element. Takes a string which can be a hex code or color name.
+
+## withLabel
+
+Enables the label to be viewed. Takes a boolean true or false value.
