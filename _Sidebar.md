@@ -58,9 +58,15 @@
 
 [Sector](#Sector)
 
+[Segment](#Segment)
+
 [Semicircle](#Semicircle)
 
 [Slider](#Slider)
+
+[Slopefield](#Slopefield)
+
+[Slopetriange](#Slopetriangle)
 
 [Stepfunction](#Stepfunction)
 
@@ -69,3 +75,5 @@
 [TapeMeasure](#TapeMeasure)
 
 [Text](#Text)
+
+[Vectorfield](#Vectorfield)
