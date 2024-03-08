@@ -768,6 +768,21 @@ elements: [
 
 ![sector](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/ee5cf892-5f46-4adc-bc51-70cb54fad319)
 
+### Segment
+
+Creates a segment which is a line with two end points. Takes two points as parameters and also has a third optional fixed length parameter which is a number `[[x,y],[x,y], length]`.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+elements: [
+	{type: "segment", def: [[0,0],[4,5]]}
+]
+```
+````
+
+![segment](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/7f3d24ce-125f-455f-836d-a60c8212c3c0)
+
 ### Semicircle
 
 Semicircle creates a semicircle which takes two points and makes and ark between them `[[x,y], [x,y]]`.
