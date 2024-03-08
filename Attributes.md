@@ -42,6 +42,14 @@ Gives a name to the element and the name is displayed by the label. Takes a stri
 
 Changes the colors of strokes which are line on the element. Takes a string which can be a hex code or color name.
 
+## strokeWidth
+
+Changes the with of the stroke. Takes a number as a value.
+
 ## withLabel
 
 Enables the label to be viewed. Takes a boolean true or false value.
+
+## visible
+
+Allows you to hide an element. Takes a boolean true or false value.
