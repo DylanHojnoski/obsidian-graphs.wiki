@@ -10,6 +10,52 @@ bounds: [-10, 10, -10, 10]
 ```
 ````
 
+## DefaultAxes
+
+This allows you to customize how the axis behaves and looks there are a lot of different attributes that can be applied here. The x and y axis are defined seperately.
+````
+```graph
+bounds: [-10, 10, 10, -10]
+defaultAxes: {
+	x: {
+	
+	},
+	y: {
+	
+	}
+}
+```
+````
+
+### Anchor
+
+Used when position is set to fixed or sticky to define where the axis should go. 
+
+* `left`
+* `right`
+* `right left`
+
+### AnchorDist
+
+A distance offset from the edge when using the anchor attribute.
+
+* number which is the amount of coordinate positions to offset
+* string with the `'px'` unit to give a pixel offset
+* string with the `'%'` unit to give a ratio based on the height or width of the board
+
+### Position
+
+Is used to define how the axis behaves when moving around the graph.
+
+* `static`: the standard behavior
+* `fixed`: the axis is placed in a fixed position based on the anchor attribute to position the axis to the right or left edge of the graph
+* `sticky`: a combination of static and fixed that puts the axis in the standard position but will stay visible when moving around the graph
+
+
+
+
+
+
 ![bounds](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/43f2c694-07aa-4537-879c-c6a5c280e3e0)
 
 ## Keep Aspect Ratio
@@ -27,6 +73,50 @@ elements: [
 ````
 
 ![keepAspectRatio](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/73cefe5a-d9b5-4037-b193-81ee33148ebb)
+
+## Drag
+
+Elements on the graph can be moved around and interacted with. If drag is set to false than they can no longer be moved around.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+drag: false
+```
+````
+
+## Label
+
+Anything that can be customized on a label can be customized on a graph label along with a new `toFraction` which will give the axis values as fraction instead of decimals when set to true.
+
+````
+```graph
+bounds: [-1, 1, 1, -1]
+defaultAxes: {
+	x: {
+		ticks: {
+			label: {
+				toFraction: true
+			}
+		}
+	},
+	y: {
+	
+	}
+}
+```
+````
+
+## MaxBoundingBox
+
+The bounding box is the initial view of the graph. MaxBoundingBox allows you to set a max view area so that it cannot be infinite.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+maxBoundingBox: [-20, 20, 20, -20]
+```
+````
 
 ## Navigation
 
