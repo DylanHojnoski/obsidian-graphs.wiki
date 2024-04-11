@@ -21,7 +21,7 @@ To create elements you need to make an elements array `elements: []`. Within tha
 There are three fields to fill out
 
 1. Type
-	* `"type: "name"`
+	* `type: "name"`
 	*  a string with the name of the element you are creating in all lower case and no spaces
 2.  Definition 
 	* `def: []`
