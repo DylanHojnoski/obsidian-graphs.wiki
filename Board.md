@@ -168,3 +168,31 @@ elements: [
 ]
 ```
 ````
+
+## Height
+
+You can set the height of the board in pixels `height: number`.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+height: 400
+elements: [
+	{type: "line", def: [[0,0], [2,3]]}
+]
+```
+````
+
+## Width
+
+You can set the width of the board in pixels `width: number`.
+
+````
+```graph
+bounds: [-10, 10, 10, -10]
+width: 400
+elements: [
+	{type: "line", def: [[0,0], [2,3]]}
+]
+```
+````
