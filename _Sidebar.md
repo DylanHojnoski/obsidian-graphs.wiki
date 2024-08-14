@@ -1,5 +1,7 @@
 # Elements
 
+## 2D
+
 [Arrow](#Arrow)
 
 [Boxplot](#Boxplot)
@@ -77,3 +79,5 @@
 [Text](#Text)
 
 [Vectorfield](#Vectorfield)
+
+## 3D
