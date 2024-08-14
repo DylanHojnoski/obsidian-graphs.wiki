@@ -81,3 +81,25 @@
 [Vectorfield](#Vectorfield)
 
 ## 3D
+
+[Setup](#Setup)
+
+[Circle3D](#Circle3D)
+
+[Curve3D](#Curve3D)
+
+[Functiongraph3D](#Functiongraph3D)
+
+[Line3D](#Line3D)
+
+[ParametricSurface3D](#ParametricSurface3D)
+
+[Plane3D](#Plane3D)
+
+[Point3D](#Point3D)
+
+[Polygon3D](#Polygon3D)
+
+[Sphere3D](#Sphere3D)
+
+[Vectorfield3D](#Vectorfield3D)
