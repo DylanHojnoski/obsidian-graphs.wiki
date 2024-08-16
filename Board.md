@@ -8,7 +8,7 @@ The bounds controls the initial size of the graph it is defined through four num
 
 ````
 ```graph
-bounds: [-10, 10, -10, 10]
+bounds: [-10, 10, 10, -10]
 ```
 ````
 
