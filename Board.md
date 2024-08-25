@@ -64,7 +64,7 @@ Is used to define how the axis behaves when moving around the graph.
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "circle", def: [[0,0], 5]}
+	{type: circle, def: [[0,0], 5]}
 ]
 ```
 ````
@@ -164,7 +164,7 @@ You can disable showing the axis and the grid line by setting `axis: false`,
 bounds: [-10, 10, 10, -10]
 axis: false
 elements: [
-	{type: "line", def: [[0,0], [2,3]]}
+	{type: line, def: [[0,0], [2,3]]}
 ]
 ```
 ````
@@ -178,7 +178,7 @@ You can set the height of the board in pixels `height: number`.
 bounds: [-10, 10, 10, -10]
 height: 400
 elements: [
-	{type: "line", def: [[0,0], [2,3]]}
+	{type: line, def: [[0,0], [2,3]]}
 ]
 ```
 ````
@@ -192,7 +192,7 @@ You can set the width of the board in pixels `width: number`.
 bounds: [-10, 10, 10, -10]
 width: 400
 elements: [
-	{type: "line", def: [[0,0], [2,3]]}
+	{type: line, def: [[0,0], [2,3]]}
 ]
 ```
 ````
