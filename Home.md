@@ -21,7 +21,7 @@ To create elements you need to make an elements array `elements: []`. Within tha
 There are three fields to fill out
 
 1. Type
-	* `type: "name"`
+	* `type: name`
 	*  a string with the name of the element you are creating in all lower case and no spaces
 2.  Definition 
 	* `def: []`
@@ -66,7 +66,7 @@ Some examples:
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "functiongraph", def: ["f:sin(x)"]}
+	{type: functiongraph, def: ["f:sin(x)"]}
 ]
 ```
 ````
@@ -82,9 +82,9 @@ For example a line requires two points to be created so we can create two points
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "point", def: [1,1]},
-	{type: "point", def: [4,5]},
-	{type: "line", def: ["e0","e1"]}
+	{type: point, def: [1,1]},
+	{type: point, def: [4,5]},
+	{type: line, def: ["e0","e1"]}
 ]
 ```
 ````
@@ -101,7 +101,7 @@ Arrow creates an arrow on the graph it takes two points with the second point be
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "arrow", def: [[2,0], [-1,4]]}
+	{type: arrow, def: [[2,0], [-1,4]]}
 ]
 ```
 ````
@@ -117,7 +117,7 @@ Creates a boxplot which takes an array containing at least 5 quantiles and then 
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "boxplot", def: [[-1, 2, 3, 3.5, 5], 2, 4]}
+	{type: boxplot, def: [[-1, 2, 3, 3.5, 5], 2, 4]}
 ]
 ```
 ````
@@ -141,7 +141,7 @@ Chart creates different types of charts it takes in an array of data and in the 
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "bar"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "bar"}}
 ]
 ```
 ````
@@ -154,7 +154,7 @@ elements: [
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "fit"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "fit"}}
 ]
 ```
 ````
@@ -167,7 +167,7 @@ elements: [
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "line"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "line"}}
 ]
 ```
 ````
@@ -180,7 +180,7 @@ elements: [
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "pie"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "pie"}}
 ]
 ```
 ````
@@ -193,7 +193,7 @@ elements: [
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "points"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "points"}}
 ]
 ```
 ````
@@ -202,7 +202,7 @@ elements: [
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [1,2,3,4], att: {chartStyle: "points"}}
+	{type: chart, def: [1,2,3,4], att: {chartStyle: "points"}}
 ]
 ```
 ````
@@ -215,7 +215,7 @@ Radar needs a paramArray.
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [[1,2,3],[4,3,2],[-5, -6, 0],[-1,5,1]], att: {chartStyle: "radar", paramArray: ["x", "y", "z"]}}
+	{type: chart, def: [[1,2,3],[4,3,2],[-5, -6, 0],[-1,5,1]], att: {chartStyle: "radar", paramArray: ["x", "y", "z"]}}
 ]
 ```
 ````
@@ -230,7 +230,7 @@ Takes an array of x coordinates and an array of y coordinates
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "chart", def: [[1,2,3],[4,3,2]], att: {chartStyle: "spline"}}
+	{type: chart, def: [[1,2,3],[4,3,2]], att: {chartStyle: "spline"}}
 ]
 ```
 ````
@@ -246,7 +246,7 @@ Creates a circle that lies on three points. Takes three points as the parameters
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "circumcircle", def: [[0,2], [2,1], [3,3]]}
+	{type: circumcircle, def: [[0,2], [2,1], [3,3]]}
 ]
 ```
 ````
@@ -262,7 +262,7 @@ Circle creates a circle at the given x,y point and then takes a radius `[[x,y], 
 bounds: [-10, 10, 10, -10]
 "keepAspectRation": true
 elements: [
-	{type: "circle", def: [[0, 0],3]}
+	{type: circle, def: [[0, 0],3]}
 ]
 ```
 ````
@@ -277,7 +277,7 @@ Creates a point at the midpoint of three points. Takes three points for the para
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "circumcenter", def: [[0,2], [2,1], [3,3]]}
+	{type: circumcenter, def: [[0,2], [2,1], [3,3]]}
 ]
 ```
 ````
@@ -292,7 +292,7 @@ Creates an arc that lies on three points. Takes three points as the parameters `
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "circumcirclearc", def: [[0,2], [2,1], [3,3]]}
+	{type: circumcirclearc, def: [[0,2], [2,1], [3,3]]}
 ]
 ```
 ````
@@ -312,7 +312,7 @@ The first parameter is a number or function that describes the x-coordinate. The
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "curve", def: ["f:x-Math.sin(x)", "f:1-Math.cos(x)", 0, "f:2*Math.PI"]}
+	{type: curve, def: ["f:x-Math.sin(x)", "f:1-Math.cos(x)", 0, "f:2*Math.PI"]}
 ]
 ```
 ````
@@ -328,7 +328,7 @@ The first parameter is a function in terms of phi (use x as variable). The secon
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "curve", def: ["f:1-Math.cos(x)", [1,0], 0, "f:2*Math.PI"]}
+	{type: curve, def: ["f:1-Math.cos(x)", [1,0], 0, "f:2*Math.PI"]}
 ]
 ```
 ````
@@ -344,7 +344,7 @@ The first parameter is an array of the x values and the second parameter is an a
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "curve", def: [[0,1,2,3,4,5,6,7,8,9],[9.2,1.3,7.2,-1.2,4.0,5.3,0.2,6.5,1.1,0.0]]}
+	{type: curve, def: [[0,1,2,3,4,5,6,7,8,9],[9.2,1.3,7.2,-1.2,4.0,5.3,0.2,6.5,1.1,0.0]]}
 ]
 ```
 ````
@@ -360,10 +360,10 @@ Difference of two closed path elements. Takes two elements for parameters. You w
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curvedifference", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
+	{type: functiongraph, def: ["f:Math.cos(x)"]},
+	{type: inequality, def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
+	{type: circle, def: [[0,0],4]},
+	{type: curvedifference, def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
 ````
@@ -379,10 +379,10 @@ Intersection of two closed path elements. Takes two elements for parameters. You
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curveintersection", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
+	{type: functiongraph, def: ["f:Math.cos(x)"]},
+	{type: inequality, def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
+	{type: circle, def: [[0,0],4]},
+	{type: curveintersection, def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
 ````
@@ -398,10 +398,10 @@ Union of two closed path elements. Takes two elements for parameters. You will a
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "functiongraph", def: ["f:Math.cos(x)"]},
-	{type: "inequality", def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
-	{type: "circle", def: [[0,0],4]},
-	{type: "curveunion", def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
+	{type: functiongraph, def: ["f:Math.cos(x)"]},
+	{type: inequality, def: ["e0"], att: {inverse:true, fillOpacity: 0.1}},
+	{type: circle, def: [[0,0],4]},
+	{type: curveunion, def: ["e1", "e2"], att: {fillColor: "yellow", fillOpacity: 0.6}}
 ]
 ```
 ````
@@ -416,7 +416,7 @@ Ellipse creates an ellipse which takes two x,y points and a number for the lengt
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "ellipse", def: [[0,0], [5,0], 20]}
+	{type: ellipse, def: [[0,0], [5,0], 20]}
 ]
 ```
 ````
@@ -431,7 +431,7 @@ Function creates an element based on a function that has the x as it parameter. 
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "functiongraph", def: ["f:Math.sin(x)"]}
+	{type: functiongraph, def: ["f:Math.sin(x)"]}
 ]
 ```
 ````
@@ -447,8 +447,8 @@ Creates a glider which lives on another element and moves along its path. Takes 
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "circle", def: [[0,2], 2]},
-	{type: "glider", def: ["e0"]}
+	{type: circle, def: [[0,2], 2]},
+	{type: glider, def: ["e0"]}
 ]
 ```
 ````
@@ -464,7 +464,7 @@ Creates an implicit curve from an implicit equation with two independent variabl
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "implicitcurve", def: ["f:1/16*x**2+y**2-1"]},
+	{type: implicitcurve, def: ["f:1/16*x**2+y**2-1"]},
 ]
 ```
 ````
@@ -480,7 +480,7 @@ Creates the incenter of a triangle from the three points taken as parameters `[[
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "incenter", def: [[0,2],[2,1], [3,4]]}
+	{type: incenter, def: [[0,2],[2,1], [3,4]]}
 ]
 ```
 ````
@@ -495,8 +495,8 @@ Inequalities can be displayed by creating an element and passing it into the ine
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "line", def: [[1,1],[0,0]]},
-	{type: "inequality", def: ["e0"]}
+	{type: line, def: [[1,1],[0,0]]},
+	{type: inequality, def: ["e0"]}
 ]
 ```
 ````
@@ -511,8 +511,8 @@ Creates an integral of an existing function on the graph. Takes in an array for 
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "functiongraph", def: ["f:2*x"]},
-	{type: "integral", def: [[-2,2], "e0"]}
+	{type: functiongraph, def: ["f:2*x"]},
+	{type: integral, def: [[-2,2], "e0"]}
 ]
 ```
 ````
@@ -527,9 +527,9 @@ Intersection displays a point where to graph elements intersect. It takes in two
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "line", def: [[0, 0],[1,1]]},
-	{type: "line", def: [[-2,0],[1, -4]]},
-	{type: "intersection", def: ["e0", "e1"]}
+	{type: line, def: [[0, 0],[1,1]]},
+	{type: line, def: [[-2,0],[1, -4]]},
+	{type: intersection, def: ["e0", "e1"]}
 ]
 ```
 ````
@@ -544,7 +544,7 @@ Lines are created by defining a line with two points. It takes two points as par
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "line", def: [[0,0],[4,1]]}
+	{type: line, def: [[0,0],[4,1]]}
 ]
 ```
 ````
@@ -559,7 +559,7 @@ Parabola creates a parabola on the graph and takes a point for the focus and a l
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "parabola", def: [[2,0], [[-1,4],[-1,-4]]]}
+	{type: parabola, def: [[2,0], [[-1,4],[-1,-4]]]}
 ]
 ```
 ````
@@ -574,8 +574,8 @@ Creates a line parallel to a line and goes through a point. Takes in a line for 
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "line", def: [[1,2],[2,4]]},
-	{type: "parallel", def: ["e0",[5,5]]}
+	{type: line, def: [[1,2],[2,4]]},
+	{type: parallel, def: ["e0",[5,5]]}
 ]
 ```
 ````
@@ -590,8 +590,8 @@ Creates a line that is perpendicular to a line and goes through a point. Takes i
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "line", def: [[1,2],[2,4]]},
-	{type: "perpendicular", def: ["e0",[5,5]]}
+	{type: line, def: [[1,2],[2,4]]},
+	{type: perpendicular, def: ["e0",[5,5]]}
 ]
 ```
 ````
@@ -606,7 +606,7 @@ Points are put onto the graph with an x and y definition `[x,y]`.
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "point", def: [1,1]}
+	{type: point, def: [1,1]}
 ]
 ```
 ````
@@ -621,7 +621,7 @@ Polygon creates a polygon on the graph it takes in as many points as you give it
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "polygon", def: [[2,0], [-1,4], [3,4]]}
+	{type: polygon, def: [[2,0], [-1,4], [3,4]]}
 ]
 ```
 ````
@@ -637,7 +637,7 @@ Creates connected series of lines from an array of points `[[x,y],[x,y],...]`
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "polygonalchain", def: [[0,2],[2,1], [3,4]]}
+	{type: polygonalchain, def: [[0,2],[2,1], [3,4]]}
 ]
 ```
 ````
@@ -653,7 +653,7 @@ Creates a regular polygon which takes two points the defines the baseline and a 
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "regularpolygon", def: [[0,2],[2,1], 5]}
+	{type: regularpolygon, def: [[0,2],[2,1], 5]}
 ]
 ```
 ````
@@ -678,7 +678,7 @@ Types
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "riemannsum", def: ["f:x", 10, "upper"]}
+	{type: riemannsum, def: ["f:x", 10, "upper"]}
 ]
 ```
 ````
@@ -694,7 +694,7 @@ Creates a sector based on three points. Takes three points as parameter `[[x,y],
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "sector", def: [[0,2],[1,4],[4,-4]]}
+	{type: sector, def: [[0,2],[1,4],[4,-4]]}
 ]
 ```
 ````
@@ -709,7 +709,7 @@ Creates a segment which is a line with two end points. Takes two points as param
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "segment", def: [[0,0],[4,5]]}
+	{type: segment, def: [[0,0],[4,5]]}
 ]
 ```
 ````
@@ -724,7 +724,7 @@ Semicircle creates a semicircle which takes two points and makes and ark between
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "semicircle", def: [[0, 0],[6,0]]}
+	{type: semicircle, def: [[0, 0],[6,0]]}
 ]
 ```
 ````
@@ -739,7 +739,7 @@ Creates a slider that you can use to change values of elements. It takes two poi
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "slider", def: [[1,2],[3,2],[1,5,10]]}
+	{type: slider, def: [[1,2],[3,2],[1,5,10]]}
 ]
 ```
 ````
@@ -754,7 +754,7 @@ Creates a slope field which takes in a function and a xData and yData array. The
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "slopefield", def: ["f:x*x-x-2", [-6,25,6], [-5,20,5]]}
+	{type: slopefield, def: ["f:x*x-x-2", [-6,25,6], [-5,20,5]]}
 ]
 ```
 ````
@@ -769,9 +769,9 @@ Creates slope triangle which displays the slope based on a point on a line. The 
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "line", def: [[0,0],[2,5]]},
-	{type: "glider", def: [0,0, "e0"]},
-	{type: "slopetriangle", def: ["e0", "e1"]}
+	{type: line, def: [[0,0],[2,5]]},
+	{type: glider, def: [0,0, "e0"]},
+	{type: slopetriangle, def: ["e0", "e1"]}
 ]
 ```
 ````
@@ -782,10 +782,10 @@ elements: [
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "functiongraph", def: ["f:sin(x)"]},
-	{type: "glider", def: [0,0, "e0"]},
-	{type: "tangent", def: ["e1"]},
-	{type: "slopetriangle", def: ["e2"]}
+	{type: functiongraph, def: ["f:sin(x)"]},
+	{type: glider, def: [0,0, "e0"]},
+	{type: tangent, def: ["e1"]},
+	{type: slopetriangle, def: ["e2"]}
 ]
 ```
 ````
@@ -801,7 +801,7 @@ Creates a step function which takes two arrays the first one for x values and th
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "stepfunction", def: [[0,1,2,3,4,5], [1,3,0,2,2,1]]}
+	{type: stepfunction, def: [[0,1,2,3,4,5], [1,3,0,2,2,1]]}
 ]
 ```
 ````
@@ -817,9 +817,9 @@ Creates a tangent line based on where a glider is on an element. Takes a glider 
 bounds: [-10, 10, 10, -10]
 keepAspectRatio: true
 elements: [
-	{type: "circle", def: [[0,2], 2]},
-	{type: "glider", def: ["e0"]},
-	{type: "tangent", def: ["e1"]}
+	{type: circle, def: [[0,2], 2]},
+	{type: glider, def: ["e0"]},
+	{type: tangent, def: ["e1"]}
 ]
 ```
 ````
@@ -834,9 +834,9 @@ Creates a tape measure that can be used to measure the distance between points. 
 ```graph
 bounds: [-10, 10, 10, -10]
 elements: [
-	{type: "tapemeasure", def: [[0,2], [2,1]]},
-	{type: "point", def: [2,2]},
-	{type: "point", def: [4,1]}
+	{type: tapemeasure, def: [[0,2], [2,1]]},
+	{type: point, def: [2,2]},
+	{type: point, def: [4,1]}
 ]
 ```
 ````
@@ -852,8 +852,8 @@ You can use LaTeX in your text by wrapping text in `$` to do inline math. To use
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "point", def: [0,1]},
-	{type: "text", def: [1,1, "Hello"], att: {anchor: "e0"}}
+	{type: point, def: [0,1]},
+	{type: text, def: [1,1, "Hello"], att: {anchor: "e0"}}
 ]
 ```
 ````
@@ -868,7 +868,7 @@ Create a vector field that takes in an array of two functions and then an xData 
 ```graph
 bounds: [-10,10,10,-10]
 elements: [
-	{type: "vectorfield", def: [["f:sin(y)", "f:cos(x)"], [-6, 25, 6], [-5,20,5]]}
+	{type: vectorfield, def: [["f:sin(y)", "f:cos(x)"], [-6, 25, 6], [-5,20,5]]}
 ]
 ```
 ````
@@ -905,7 +905,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "circle3d", def: [[1,1,1], [1,1,1], 3]}
+	{type: circle3d, def: [[1,1,1], [1,1,1], 3]}
 ]
 ```
 ````
@@ -923,7 +923,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "curve3d", def: ["f:x", "f:-x", "f:x", [0, 5]]}
+	{type: curve3d, def: ["f:x", "f:-x", "f:x", [0, 5]]}
 ]
 ```
 ````
@@ -941,7 +941,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "functiongraph3d", def: ["f:sin(x*y/4)", [-5, 5], [-5, 5]]}
+	{type: functiongraph3d, def: ["f:sin(x*y/4)", [-5, 5], [-5, 5]]}
 ]
 ```
 ````
@@ -959,7 +959,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "line3d", def: [[0,0,0], [4,4,5]]}
+	{type: line3d, def: [[0,0,0], [4,4,5]]}
 ]
 ```
 ````
@@ -977,7 +977,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "parametricsurface3d", def: ["f:(2+cos(x))*cos(y)" , "f:(2+cos(x))*sin(y)", "f:sin(x)", [-5, "f:2*PI"], [-5, "f:PI"]]},
+	{type: parametricsurface3d, def: ["f:(2+cos(x))*cos(y)" , "f:(2+cos(x))*sin(y)", "f:sin(x)", [-5, "f:2*PI"], [-5, "f:PI"]]},
 ]
 ```
 ````
@@ -995,7 +995,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "plane3d", def: [[1,-1,1], [0,1,0], [2,1,1]], att: {fillColor: "purple"}}
+	{type: plane3d, def: [[1,-1,1], [0,1,0], [2,1,1]], att: {fillColor: "purple"}}
 ]
 ```
 ````
@@ -1013,7 +1013,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "point3d", def: [1,1,1]}
+	{type: point3d, def: [1,1,1]}
 ]
 ```
 ````
@@ -1031,7 +1031,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "polygon3d", def: [[3,3,0],[1,1,1],[-1,-1,-1]]}
+	{type: polygon3d, def: [[3,3,0],[1,1,1],[-1,-1,-1]]}
 ]
 ```
 ````
@@ -1049,7 +1049,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepAspectRatio: true
 elements: [
-	{type: "sphere3d", def: [[0,0,0], 2]},
+	{type: sphere3d, def: [[0,0,0], 2]},
 ]
 ```
 ````
@@ -1067,7 +1067,7 @@ bounds3d: [[-5,5],[-5,5],[-5,5]]
 axis: false
 keepaspectratio: true
 elements: [
-	{type: "vectorfield3d", def: [["f:sin(x)", "f:sin(y)", "f:sin(z)"], [-5, 5, 5], [-5, 5, 5], [-5, 5, 5]]}
+	{type: vectorfield3d, def: [["f:sin(x)", "f:sin(y)", "f:sin(z)"], [-5, 5, 5], [-5, 5, 5], [-5, 5, 5]]}
 ]
 ```
 ````
