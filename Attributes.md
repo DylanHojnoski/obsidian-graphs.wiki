@@ -1,198 +1,81 @@
-# Board
+# Attributes
 
-The board is the graph base which all the elements get to applied to. The board can be customized with various attributes.
+Attributes are parts of elements that can modify how they look or work.
 
-## Bounds
+Attributes are put in the `att: {}` section when creating an element after the `type` and `def`.
 
-The bounds controls the initial size of the graph it is defined through four numbers in an array `[xmin, ymax, xmax, ymin]`
+### Example
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
+```yaml
+{type: line, def: [[0,0],[1,5]], att: {strokeColor: "blue"}}
 ```
-````
 
-![bounds](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/43f2c694-07aa-4537-879c-c6a5c280e3e0)
+* changes the stroke color to blue
 
-## DefaultAxes
+## anchor
 
-This allows you to customize how the axis behaves and looks there are a lot of different attributes that can be applied here. The x and y axis are defined seperately.
-````
-```graph
-bounds: [-10, 10, 10, -10]
-defaultAxes: {
-	x: {
-	
-	},
-	y: {
-	
-	}
-}
-```
-````
+Anchors an element to another element so that it is moved with the other element. Takes a string with a composed element.
 
-### Anchor
+## dash
 
-Used when position is set to fixed or sticky to define where the axis should go. 
+Makes the line a dashed line. Takes a number as a parameter.
 
-* `left`
-* `right`
-* `right left`
+* 0 for a solid line
+* 1 for a dotted line
+* 2 for a line with small dashes
+* 3 for a line with medium dashes
+* 4 for a line with big dashes
+* 5 for a line with alternating medium and big dashes and large gaps
+* 6 for a line with alternating medium and big dashes and small gaps
 
-### AnchorDist
+## fillColor
 
-A distance offset from the edge when using the anchor attribute.
+Changes the color of the fill. Takes a string which can be a hex code or color name.
 
-* number which is the amount of coordinate positions to offset
-* string with the `'px'` unit to give a pixel offset
-* string with the `'%'` unit to give a ratio based on the height or width of the board
+## fillOpacity
 
-### Position
+Changes the opacity of the fill. Takes a number between 0 and 1 with 0 being transparent and 1 being opaque.
 
-Is used to define how the axis behaves when moving around the graph.
+## fixed
 
-* `static`: the standard behavior
-* `fixed`: the axis is placed in a fixed position based on the anchor attribute to position the axis to the right or left edge of the graph
-* `sticky`: a combination of static and fixed that puts the axis in the standard position but will stay visible when moving around the graph
+Changes whether an element can be moved or not. Takes a boolean true or false value.
 
-## Keep Aspect Ratio
+## label
 
-`keepAspectRatio` when set to true makes it so that the scale of both axis will always be the same. This is good when graphing a circle and wanting it to actually appear like a circle.
+Creates a label that is attached to the element.
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
-keepAspectRatio: true
-elements: [
-	{type: circle, def: [[0,0], 5]}
-]
-```
-````
+## name
 
-![keepAspectRatio](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/73cefe5a-d9b5-4037-b193-81ee33148ebb)
+Gives a name to the element and the name is displayed by the label. Takes a string.
 
-## Drag
+## shadow
 
-Elements on the graph can be moved around and interacted with. If drag is set to false than they can no longer be moved around.
+Gives elements a shadow. Takes a boolean true or false value.
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
-drag: false
-```
-````
+## snapToGrid
 
-## Label
+Makes points move in increments of one. Takes a boolean true or false value.
 
-Anything that can be customized on a label can be customized on a graph label along with a new `toFraction` which will give the axis values as fraction instead of decimals when set to true.
+## strokeColor
 
-````
-```graph
-bounds: [-1, 1, 1, -1]
-defaultAxes: {
-	x: {
-		ticks: {
-			label: {
-				toFraction: true
-			}
-		}
-	},
-	y: {
-	
-	}
-}
-```
-````
+Changes the colors of strokes which are line on the element. Takes a string which can be a hex code or color name.
 
-## MaxBoundingBox
+## strokeOpacity
 
-The bounding box is the initial view of the graph. MaxBoundingBox allows you to set a max view area so that it cannot be infinite.
+Makes the stroke of an element transparent. Takes a number between 0 and 1 with 0 being fully transparent and 1 being opaque.
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
-maxBoundingBox: [-20, 20, 20, -20]
-```
-````
+## strokeWidth
 
-## Navigation
+Changes the with of the stroke. Takes a number as a value.
 
-At the bottom right of the graph there is navigation to move within the graph. By default navigation is on but can be disabled with `showNavigation: false`
+## trace
 
-* \+
-	* zoom in
-* O 
-	* reset zoom and position
-* \-
-	* zoom out
-* $\leftarrow$
-	* move left
-* $\downarrow$
-	* move down
-* $\uparrow$
-	* move up
-* $\rightarrow$
-	* move right
-	
-With navigation
+Traces an element when moved meaning that a copy of the element to the background is made when it is moved. Takes a boolean true or false value.
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
-```
-````
+## withLabel
 
-![navigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/5b094d88-287e-4d16-9227-4f08ec3c9f9f)
+Enables the label to be viewed. Takes a boolean true or false value.
 
-Without navigation
+## visible
 
-````
-```graph
-bounds: [-10, 10, 10, -10]
-showNavigation: false
-```
-````
-
-![noNavigation](https://github.com/DylanHojnoski/obsidian-graphs/assets/68570349/9b0ea6d0-d515-41dc-a40e-1c66593de5f7)
-
-## Axis
-
-You can disable showing the axis and the grid line by setting `axis: false`,
-
-````
-```graph
-bounds: [-10, 10, 10, -10]
-axis: false
-elements: [
-	{type: line, def: [[0,0], [2,3]]}
-]
-```
-````
-
-## Height
-
-You can set the height of the board in pixels `height: number`.
-
-````
-```graph
-bounds: [-10, 10, 10, -10]
-height: 400
-elements: [
-	{type: line, def: [[0,0], [2,3]]}
-]
-```
-````
-
-## Width
-
-You can set the width of the board in pixels `width: number`.
-
-````
-```graph
-bounds: [-10, 10, 10, -10]
-width: 400
-elements: [
-	{type: line, def: [[0,0], [2,3]]}
-]
-```
-````
+Allows you to hide an element. Takes a boolean true or false value.
