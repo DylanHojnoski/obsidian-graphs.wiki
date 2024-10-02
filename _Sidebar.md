@@ -4,102 +4,102 @@
 
 [Arrow](home#Arrow)
 
-[Boxplot](#Boxplot)
+[Boxplot](home#Boxplot)
 
-[Chart](#Chart)
+[Chart](home#Chart)
 
-[Circumcircle](#Circumcircle)
+[Circumcircle](home#Circumcircle)
 
-[Circle](#Circle)
+[Circle](home#Circle)
 
-[Circumcenter](#Circumcenter)
+[Circumcenter](home#Circumcenter)
 
-[CircumcircleArc](#CircumcircleArc)
+[CircumcircleArc](home#CircumcircleArc)
 
-[Curve](#Curve)
+[Curve](home#Curve)
 
-[CurveDifference](#CurveDifference)
+[CurveDifference](home#CurveDifference)
 
-[CurveIntersection](#CurveIntersection)
+[CurveIntersection](home#CurveIntersection)
 
-[CurveUnion](#CurveUnion)
+[CurveUnion](home#CurveUnion)
 
-[Ellipse](#Ellipse)
+[Ellipse](home#Ellipse)
 
-[Functiongraph](#Functiongraph)
+[Functiongraph](home#Functiongraph)
 
-[Glider](#Glider)
+[Glider](home#Glider)
 
-[ImplicitCurve](#ImplicitCurve)
+[ImplicitCurve](home#ImplicitCurve)
 
-[Incenter](#Incenter)
+[Incenter](home#Incenter)
 
-[Inequality](#Inequality)
+[Inequality](home#Inequality)
 
-[Integral](#Integral)
+[Integral](home#Integral)
 
-[Intersection](#Intersection)
+[Intersection](home#Intersection)
 
-[Line](#Line)
+[Line](home#Line)
 
-[Parabola](#Parabola)
+[Parabola](home#Parabola)
 
-[Parallel](#Parallel)
+[Parallel](home#Parallel)
 
-[Pependicular](#Perpendicular)
+[Pependicular](home#Perpendicular)
 
-[Point](#Point)
+[Point](home#Point)
 
-[Polygon](#Polygon)
+[Polygon](home#Polygon)
 
-[Polygonalchain](#Polygonalchain)
+[Polygonalchain](home#Polygonalchain)
 
-[RegualarPolygon](#RegularPolygon)
+[RegualarPolygon](home#RegularPolygon)
 
-[Riemannsum](#Remannsum)
+[Riemannsum](home#Remannsum)
 
-[Sector](#Sector)
+[Sector](home#Sector)
 
-[Segment](#Segment)
+[Segment](home#Segment)
 
-[Semicircle](#Semicircle)
+[Semicircle](home#Semicircle)
 
-[Slider](#Slider)
+[Slider](home#Slider)
 
-[Slopefield](#Slopefield)
+[Slopefield](home#Slopefield)
 
-[Slopetriange](#Slopetriangle)
+[Slopetriange](home#Slopetriangle)
 
-[Stepfunction](#Stepfunction)
+[Stepfunction](home#Stepfunction)
 
-[Tangent](#Tangent)
+[Tangent](home#Tangent)
 
-[TapeMeasure](#TapeMeasure)
+[TapeMeasure](home#TapeMeasure)
 
-[Text](#Text)
+[Text](home#Text)
 
-[Vectorfield](#Vectorfield)
+[Vectorfield](home#Vectorfield)
 
 ## 3D
 
-[Setup](#Setup)
+[Setup](home#Setup)
 
-[Circle3D](#Circle3D)
+[Circle3D](home#Circle3D)
 
-[Curve3D](#Curve3D)
+[Curve3D](home#Curve3D)
 
-[Functiongraph3D](#Functiongraph3D)
+[Functiongraph3D](home#Functiongraph3D)
 
-[Line3D](#Line3D)
+[Line3D](home#Line3D)
 
-[ParametricSurface3D](#ParametricSurface3D)
+[ParametricSurface3D](home#ParametricSurface3D)
 
-[Plane3D](#Plane3D)
+[Plane3D](home#Plane3D)
 
-[Point3D](#Point3D)
+[Point3D](home#Point3D)
 
-[Polygon3D](#Polygon3D)
+[Polygon3D](home#Polygon3D)
 
-[Sphere3D](#Sphere3D)
+[Sphere3D](home#Sphere3D)
 
-[Vectorfield3D](#Vectorfield3D)
+[Vectorfield3D](home#Vectorfield3D)
