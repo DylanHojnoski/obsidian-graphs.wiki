@@ -2,7 +2,7 @@
 
 ## 2D
 
-[Arrow](wiki#Arrow)
+[Arrow](home#Arrow)
 
 [Boxplot](#Boxplot)
 
