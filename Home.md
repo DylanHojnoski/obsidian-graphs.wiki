@@ -1,3 +1,8 @@
+> [!warning]
+> The wiki has been moved to [https://dylanhojnoski.github.io/obsidian-graphs-wiki/](https://dylanhojnoski.github.io/obsidian-graphs-wiki/)
+>
+> This is no longer being updated.
+
 Obsidian Graphs is controlled through using a code block with the "graph" language. It the takes YAML to create a graph and add elements to the graph. The underlying graphing library being used is JSXGraph so if there is something that you are looking for that is not in this documentation go to [JSXGraph Docs](https://jsxgraph.org/wp/docs/index.html). There are some features in the JSXGraph Docs that will not be possible with this plugin.
 
 ## Bounds
